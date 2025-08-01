@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Website</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Company Logo</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="career.html">Career</a>
+      <a href="#" target="_blank">ERP Login</a>
+      <a href="#" target="_blank">Supplier Registration</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-video">
+      <video autoplay muted loop id="introVideo">
+        <source src="placeholder-video.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <section class="services">
+      <h2>Our Services</h2>
+      <ul>
+        <li>Service 1</li>
+        <li>Service 2</li>
+        <li>Service 3</li>
+      </ul>
+    </section>
+
+    <section class="products">
+      <h2>Our Products</h2>
+      <div class="product-grid">
+        <img src="product1.jpg" alt="Product 1" onclick="openModal(this)" />
+        <img src="product2.jpg" alt="Product 2" onclick="openModal(this)" />
+      </div>
+    </section>
+  </main>
+
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img id="modalImage" src="" alt="Product Large" />
+      <div class="product-info">
+        <p>Colors: Red, Blue</p>
+        <p class="summary">Short Summary of Product</p>
+        <button onclick="showMore()">More</button>
+        <div class="more-details hidden">
+          <p>Full details about product, features, specs, and high-res image.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
